@@ -1,32 +1,32 @@
 backbone.layers.0.0:
-  chosen: Bottleneck_Block_3x3_v1
+  chosen: Bottleneck_Block
 backbone.layers.0.1:
-  chosen: Bottleneck_Block_3x3_v3
+  chosen: ConvSPD
 backbone.layers.0.2:
-  chosen: Bottleneck_Block_3x3_v4
+  chosen: SPPF_Block
 backbone.layers.1.0:
-  chosen: Bottleneck_Block_3x3_v3
+  chosen: ConvSPD
 backbone.layers.1.1:
-  chosen: Bottleneck_Block_3x3_v4
+  chosen: SPPF_Block
 backbone.layers.1.2:
-  chosen: Bottleneck_Block_3x3_v3
+  chosen: ConvSPD
 backbone.layers.1.3:
-  chosen: Bottleneck_Block_3x3_v1
+  chosen: Bottleneck_Block
 backbone.layers.2.0:
-  chosen: Bottleneck_Block_3x3_v1
+  chosen: Bottleneck_Block
 backbone.layers.2.1:
-  chosen: Bottleneck_Block_3x3_v3
+  chosen: ConvSPD
 backbone.layers.2.2:
-  chosen: Bottleneck_Block_3x3_v1
+  chosen: Bottleneck_Block
 backbone.layers.2.3:
-  chosen: Bottleneck_Block_3x3_v4
+  chosen: SPPF_Block
 backbone.layers.2.4:
-  chosen: Bottleneck_Block_3x3_v4
+  chosen: SPPF_Block
 backbone.layers.2.5:
-  chosen: Bottleneck_Block_3x3_v3
+  chosen: ConvSPD
 backbone.layers.3.0:
-  chosen: Bottleneck_Block_3x3_v4
+  chosen: SPPF_Block
 backbone.layers.3.1:
-  chosen: Bottleneck_Block_3x3_v3
+  chosen: ConvSPD
 backbone.layers.3.2:
-  chosen: Bottleneck_Block_3x3_v3
+  chosen: ConvSPD
